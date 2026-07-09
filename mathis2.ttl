@@ -1,0 +1,85 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix battinfo: <http://w3id.org/battinfo#> .
+@prefix chameo: <https://w3id.org/emmo/domain/characterisation-methodology/chameo#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+
+@prefix equipment: <https://w3id.org/batteryequipment/public/ontology#> .
+@prefix coater: <https://w3id.org/coater/public/ontology#> .
+
+
+@base <https://w3id.org/mathis/public/ontology> .
+@prefix mathis: <https://w3id.org/mathis/public/ontology#> .
+
+# Ontology Declaration
+# Declare this as an ontology and import BBO ontology
+<https://w3id.org/mathis/public/ontology> rdf:type owl:Ontology ;
+    owl:imports <https://w3id.org/emmo/1.0.0-rc1> ,
+                <https://w3id.org/emmo/domain/characterisation-methodology/1.0.0/chameo-inferred> ;
+    owl:imports <https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing> ;
+    owl:imports <https://raw.githubusercontent.com/HEU-BATMACHINE/equipment-public-resources/refs/heads/main/equipment.ttl> ;
+    #owl:imports <https://w3id.org/emmo/domain/characterisation-methodology/chameo-inferred> ;
+    #owl:imports < https://raw.githubusercontent.com/emmo-repo/domain-characterisation-methodology/refs/heads/main/chameo.ttl> ;
+    #owl:imports <http://www.w3.org/ns/csvw> ;
+    rdfs:label "Custom ontology for describing Mathis coater for batteries" ;
+    rdfs:comment "An extension of the EMMO ontology defining the equipment and processes for the coater equipment." ;
+    dcterms:title "Custom ontology for describing Mathis coater for batteries"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    vann:preferredNamespacePrefix "coater" ;
+    vann:preferredNamespaceUri    <https://w3id.org/mathis/public/ontology#> ;
+    dcterms:created   "2025-10-23"^^xsd:date ;
+    dcterms:issued   "2025-10-23"^^xsd:date ;
+    dcterms:modified "2025-11-21"^^xsd:date ;
+    dcterms:publisher "SINTEF" ;
+    dcterms:contributor "SINTEF"@en ,"SINTEF Industry"@en ;
+    dcterms:creator "Sridevi Krishnamurthi (SINTEF)"@en ,
+                    "Simon Clark (SINTEF)"@en ,
+                    "Sylvain Gouttebroze (SINTEF)"@en ;
+    owl:versionIRI  <https://w3id.org/mathis/public/ontology/1.0.0> ;
+    owl:versionInfo "1.0.0"@en .
+#-----------------------------------
+# section to deal with properties
+#-----------------------------------
+# Mathis coater requires the addition of the classes for bottom and top part of the hotair dryer
+
+# Define the DryerDevice1Bottom class
+mathis:HotAir_DryerDevice1Bottom rdf:type owl:Class ;
+    rdfs:subClassOf coater:HotAir_DryerDevice1 ;
+    rdfs:comment "Bottom Part of First furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
+    rdfs:label "HotAir_DryerDevice1Bottom"@en ;
+    skos:prefLabel "HotAir_DryerDevice1Bottom"@en .
+
+# Define the DryerDevice1Top class
+mathis:HotAir_DryerDevice1Top rdf:type owl:Class ;
+    rdfs:subClassOf coater:HotAir_DryerDevice1 ;
+    rdfs:comment "Top part of First furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
+    rdfs:label "HotAir_DryerDevice1Top"@en ;
+    skos:prefLabel "HotAir_DryerDevice1Top"@en .
+
+# specify that they are disjoint
+mathis:HotAir_DryerDevice1Bottom owl:disjointWith mathis:HotAir_DryerDevice1Top .
+
+# Define the DryerDevice2Bottom class
+mathis:HotAir_DryerDevice2Bottom rdf:type owl:Class ;
+    rdfs:subClassOf coater:HotAir_DryerDevice2 ;
+    rdfs:comment "Bottom Part of Second furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
+    rdfs:label "HotAir_DryerDevice2Bottom"@en ;
+    skos:prefLabel "HotAir_DryerDevice2Bottom"@en .
+
+# Define the DryerDevice2Top class
+mathis:HotAir_DryerDevice2Top rdf:type owl:Class ;
+    rdfs:subClassOf coater:HotAir_DryerDevice2 ;
+    rdfs:comment "Top part of Second furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
+    rdfs:label "HotAir_DryerDevice2Top"@en ;
+    skos:prefLabel "HotAir_DryerDevice2Top"@en .
+
+# specify that they are disjoint
+mathis:HotAir_DryerDevice2Bottom owl:disjointWith mathis:HotAir_DryerDevice2Top .
+
