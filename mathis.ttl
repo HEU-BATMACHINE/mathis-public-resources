@@ -4,7 +4,6 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix emmo: <https://w3id.org/emmo#> .
 @prefix equipment: <https://w3id.org/batteryequipment/public/ontology#> .
-#@prefix : <http://example.org/ontology/unknown#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix battinfo: <http://w3id.org/battinfo#> .
 @prefix chameo: <https://w3id.org/emmo/domain/characterisation-methodology/chameo#> .
