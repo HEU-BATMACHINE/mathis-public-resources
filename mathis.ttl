@@ -29,6 +29,8 @@
     rdfs:label "Custom ontology for describing Mathis coater for batteries" ;
     rdfs:comment "An extension of the EMMO ontology defining the equipment and processes for the coater equipment." ;
     dcterms:title "Custom ontology for describing Mathis coater for batteries"@en ;
+    dcterms:description "An extension of the EMMO ontology defining the equipment and processes for the coater equipment."@en ;
+    dcterms:bibliographicCitation "SINTEF (2025). Custom ontology for describing Mathis coater for batteries (version 1.0.0). https://w3id.org/mathis/public/ontology/1.0.0"@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     vann:preferredNamespacePrefix "coater" ;
     vann:preferredNamespaceUri    <https://w3id.org/mathis/public/ontology#> ;
@@ -424,6 +426,9 @@ coater:ElectrodeCoatingProcess rdfs:subClassOf [
 #  emmo:hasReferenceUnit  emmo:MilliMetre .
 
 coater:WidthQuantity a owl:Class ;
+  rdfs:label "WidthQuantity"@en ;
+  skos:prefLabel "WidthQuantity"@en ;
+  rdfs:comment "A length quantity describing a width, expressed as one decimal value in millimetre."@en ;
   rdfs:subClassOf emmo:Length ;
   rdfs:subClassOf
     # exactly 1 numerical value (datatype decimal)
@@ -439,6 +444,9 @@ coater:WidthQuantity a owl:Class ;
     ] .
 
 coater:SpeedQuantity a owl:Class ;
+  rdfs:label "SpeedQuantity"@en ;
+  skos:prefLabel "SpeedQuantity"@en ;
+  rdfs:comment "A speed quantity, expressed as one decimal value in metre per minute."@en ;
   rdfs:subClassOf emmo:Speed ;
   rdfs:subClassOf
     # exactly 1 numerical value (datatype decimal)
@@ -454,6 +462,9 @@ coater:SpeedQuantity a owl:Class ;
     ] .
 
 coater:TemperatureQuantity a owl:Class ;
+  rdfs:label "TemperatureQuantity"@en ;
+  skos:prefLabel "TemperatureQuantity"@en ;
+  rdfs:comment "A temperature quantity, expressed as one decimal value in degree Celsius."@en ;
   rdfs:subClassOf emmo:EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f ;
   rdfs:subClassOf
     # exactly 1 numerical value (datatype decimal)
