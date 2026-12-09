@@ -48,6 +48,7 @@
 #-----------------------------------
 #Measurement point defined to represent a row in our csv files and ensure consistency
 equipment:MeasurementPoint rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Measurement point collected from an equipment"@en ;
     rdfs:subClassOf chameo:RawData ;
     rdfs:comment "Class to define the measurement points collected from the equipment."@en ;
     rdfs:label "MeasurementPoint"@en ;
@@ -73,6 +74,7 @@ equipment:hasDateTimeStampData rdf:type owl:ObjectProperty ;
 
 #Command point defined to represent a row in our csv files and ensure consistency
 equipment:CommandPoint rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Command point collected from an equipment"@en ;
     rdfs:subClassOf chameo:RawData ;
     rdfs:comment "Class to define the command points collected from the equipment."@en ;
     rdfs:label "CommandPoint"@en ;
@@ -90,12 +92,14 @@ equipment:CommandPoint rdf:type owl:Class ;
 #emmo:Command https://w3id.org/emmo#EMMO_51645022_3a21_4fa9_a9ce_a795eebbeca7
 
 equipment:DeviceControlProcess rdf:type owl:Class;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Control process of an equipment"@en ;
     rdfs:subClassOf emmo:EMMO_51645022_3a21_4fa9_a9ce_a795eebbeca7 ;
     rdfs:comment "Class to define the control process for an equipment."@en ;
     rdfs:label "DeviceControlProcess"@en ;
     skos:prefLabel "DeviceControlProcess"@en .
 
 equipment:CommandInput rdf:type owl:Class;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Control command for an equipment"@en ;
     #emmo:Objective https://w3id.org/emmo#EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978
     rdfs:subClassOf emmo:EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978 ;
     rdfs:comment "Class to define the control command for an equipment."@en ;
@@ -105,6 +109,7 @@ equipment:CommandInput rdf:type owl:Class;
 
 # Define the Equipment class
 equipment:ManufacturingEquipment rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Manufacturing system made of several devices"@en ;
     # EMMO concept for Tool: https://w3id.org/emmo#EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe
     rdfs:subClassOf emmo:EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe ;
     rdfs:comment "Refers to larger systems or sets of tools used for a specific purpose, often involving multiple components working together. Equipment generally denotes something more complex or industrial, such as manufacturing machinery, medical systems, or laboratory apparatus. Example: A printing press or a medical imaging machine would be considered equipment, as they are larger, more complex setups used for industrial or professional applications."@en ;
@@ -113,6 +118,7 @@ equipment:ManufacturingEquipment rdf:type owl:Class ;
 
 # Define the Device class
 equipment:ManufacturingDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Self-contained machine with a specific function in manufacturing"@en ;
     # EMMO concept for Tool: https://w3id.org/emmo#EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe
     rdfs:subClassOf emmo:EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe ;
     rdfs:comment "Refers to a smaller, often more self-contained tool or machine that serves a specific function. Devices are typically simpler than equipment and are often more portable or singular in function. Example: A thermometer, smartphone, or a blood pressure monitor would be considered a device because they are relatively small and perform specific functions."@en ;
@@ -121,6 +127,7 @@ equipment:ManufacturingDevice rdf:type owl:Class ;
 
 # Define the Component class
 equipment:ManufacturingComponent rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Part of a device or equipment with a specific function"@en ;
     # EMMO concept for Tool: https://w3id.org/emmo#EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe
     rdfs:subClassOf emmo:EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe ;
     rdfs:comment "A component is a smaller part or unit within a larger system or piece of equipment. It typically has a specific role or function within the equipment but doesn't perform the overall task on its own. Examples include a processor in a computer, a gear in an engine, or a valve in a pump. Components are building blocks of equipment and must be integrated into a system to contribute to the equipment's overall function."@en ;
@@ -129,6 +136,7 @@ equipment:ManufacturingComponent rdf:type owl:Class ;
 
 # Define the CommandProperty class
 equipment:CommandProperty rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Command sent to a device"@en ;
     # EMMO concept for ObjectiveProperty: https://w3id.org/emmo#EMMO_dd4a7f3e_ef56_466c_ac1a_d2716b5f87ec
     rdfs:subClassOf emmo:EMMO_dd4a7f3e_ef56_466c_ac1a_d2716b5f87ec ;
     rdfs:comment "A command to be sent to a device."@en ;
@@ -170,6 +178,7 @@ equipment:hasEquipmentModel rdf:type owl:DatatypeProperty ;
 #-------------------------------------------
 # Define the CoaterDryerEquipment class
 coater:CoaterDryerEquipment rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Coater and dryer line for rolled electrodes"@en ;
     rdfs:subClassOf equipment:ManufacturingEquipment ;
     rdfs:comment "Coater and dryer equipment for the production of rolled electrodes."@en ;
     rdfs:label "CoaterDryerEquipment"@en ;
@@ -177,6 +186,7 @@ coater:CoaterDryerEquipment rdf:type owl:Class ;
 
 # Define the CoatingDevice class
 coater:CoatingDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Device that coats the substrate foil"@en ;
     rdfs:subClassOf equipment:ManufacturingDevice ;
     rdfs:comment "Coating device for the production of rolled electrodes."@en ;
     rdfs:label "CoatingDevice"@en ;
@@ -184,6 +194,7 @@ coater:CoatingDevice rdf:type owl:Class ;
 
 # Define the UnwindingDevice class
 coater:UnwindingDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Device that unrolls the substrate foil"@en ;
     rdfs:subClassOf equipment:ManufacturingDevice ;
     rdfs:comment "Unwinding device to unroll the substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "UnwindingDevice"@en ;
@@ -191,6 +202,7 @@ coater:UnwindingDevice rdf:type owl:Class ;
 
 # Define the RewindingDevice class
 coater:RewindingDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Device that rolls up the coated foil"@en ;
     rdfs:subClassOf equipment:ManufacturingDevice ;
     rdfs:comment "Rewinding device to roll the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "RewindingDevice"@en ;
@@ -198,6 +210,7 @@ coater:RewindingDevice rdf:type owl:Class ;
 
 # Define the DryerDevice class
 coater:DryerDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Device that dries the coated foil"@en ;
     rdfs:subClassOf equipment:ManufacturingDevice ;
     rdfs:comment "Dyer device to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "DryerDevice"@en ;
@@ -205,6 +218,7 @@ coater:DryerDevice rdf:type owl:Class ;
 
 # Define the DryerDevice class
 coater:IR_DryerDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Infrared dryer for the coated foil"@en ;
     rdfs:subClassOf coater:DryerDevice ;
     rdfs:comment "Dyer device based on IR energy source to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "IR_DryerDevice"@en ;
@@ -212,6 +226,7 @@ coater:IR_DryerDevice rdf:type owl:Class ;
 
 # Define the DryerDevice class
 coater:HotAir_DryerDevice rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Hot air dryer for the coated foil"@en ;
     rdfs:subClassOf coater:DryerDevice ;
     rdfs:comment "Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice"@en ;
@@ -219,6 +234,7 @@ coater:HotAir_DryerDevice rdf:type owl:Class ;
 
 # Define the DryerDevice1 class
 coater:HotAir_DryerDevice1 rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "First hot air dryer furnace"@en ;
     rdfs:subClassOf coater:HotAir_DryerDevice ;
     rdfs:comment "First furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice1"@en ;
@@ -226,6 +242,7 @@ coater:HotAir_DryerDevice1 rdf:type owl:Class ;
 
 # Define the DryerDevice2 class
 coater:HotAir_DryerDevice2 rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Second hot air dryer furnace"@en ;
     rdfs:subClassOf coater:HotAir_DryerDevice ;
     rdfs:comment "Second furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice2"@en ;
@@ -236,6 +253,7 @@ coater:HotAir_DryerDevice1 owl:disjointWith coater:HotAir_DryerDevice2 .
 
 # Define the DryerDevice1Bottom class
 coater:HotAir_DryerDevice1Bottom rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Bottom part of the first hot air dryer furnace"@en ;
     rdfs:subClassOf coater:HotAir_DryerDevice1 ;
     rdfs:comment "Bottom Part of First furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice1Bottom"@en ;
@@ -243,6 +261,7 @@ coater:HotAir_DryerDevice1Bottom rdf:type owl:Class ;
 
 # Define the DryerDevice1Top class
 coater:HotAir_DryerDevice1Top rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Top part of the first hot air dryer furnace"@en ;
     rdfs:subClassOf coater:HotAir_DryerDevice1 ;
     rdfs:comment "Top part of First furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice1Top"@en ;
@@ -253,6 +272,7 @@ coater:HotAir_DryerDevice1Bottom owl:disjointWith coater:HotAir_DryerDevice1Top 
 
 # Define the DryerDevice2Bottom class
 coater:HotAir_DryerDevice2Bottom rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Bottom part of the second hot air dryer furnace"@en ;
     rdfs:subClassOf coater:HotAir_DryerDevice2 ;
     rdfs:comment "Bottom Part of Second furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice2Bottom"@en ;
@@ -260,6 +280,7 @@ coater:HotAir_DryerDevice2Bottom rdf:type owl:Class ;
 
 # Define the DryerDevice2Top class
 coater:HotAir_DryerDevice2Top rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Top part of the second hot air dryer furnace"@en ;
     rdfs:subClassOf coater:HotAir_DryerDevice2 ;
     rdfs:comment "Top part of Second furnace in the Dyer device based on a furnace with Hot Air to heat and dry the coated substrate foil for the production of rolled electrodes."@en ;
     rdfs:label "HotAir_DryerDevice2Top"@en ;
@@ -350,6 +371,7 @@ coater:hasWinderTensionData rdf:type owl:ObjectProperty ;
 #----------------------------
 # create the processes
 coater:ElectrodeCoatingDryingProcess rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Coating and drying of rolled electrodes"@en ;
     # EMMO concept for Manufacturing: https://w3id.org/emmo#EMMO_a4d66059_5dd3_4b90_b4cb_10960559441b
     rdfs:subClassOf emmo:EMMO_a4d66059_5dd3_4b90_b4cb_10960559441b ;
     rdfs:comment "Process for producing dried rolled electrodes."@en ;
@@ -357,6 +379,7 @@ coater:ElectrodeCoatingDryingProcess rdf:type owl:Class ;
     skos:prefLabel "ElectrodeCoatingDryingProcess"@en .
 
 coater:ElectrodeUnwindingProcess rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Unwinding of a rolled foil"@en ;
     # EMMO concept for ReshapeManufacturing: https://w3id.org/emmo#EMMO_2b4783a6_36ad_48c8_8f5d_fe7c05ad298b
     rdfs:subClassOf emmo:EMMO_2b4783a6_36ad_48c8_8f5d_fe7c05ad298b ;
     rdfs:comment "Process of unwinding a rolled foil product."@en ;
@@ -364,6 +387,7 @@ coater:ElectrodeUnwindingProcess rdf:type owl:Class ;
     skos:prefLabel "ElectrodeUnwindingProcess"@en .
 
 coater:ElectrodeRewindingProcess rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Rewinding of a coated foil"@en ;
     # EMMO concept for ReshapeManufacturing: https://w3id.org/emmo#EMMO_2b4783a6_36ad_48c8_8f5d_fe7c05ad298b
     rdfs:subClassOf emmo:EMMO_2b4783a6_36ad_48c8_8f5d_fe7c05ad298b ;
     rdfs:comment "Process of rewinding a rolled foil product."@en ;
@@ -371,6 +395,7 @@ coater:ElectrodeRewindingProcess rdf:type owl:Class ;
     skos:prefLabel "ElectrodeRewindingProcess"@en .
 
 coater:ElectrodeCoatingProcess rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Coating of a substrate with electrode slurry"@en ;
     # EMMO concept for CoatinManufacturing: https://w3id.org/emmo#EMMO_92028373_3a43_4b80_9a69_caca22df3918
     rdfs:subClassOf emmo:EMMO_92028373_3a43_4b80_9a69_caca22df3918 ;
     rdfs:comment "Process of coating a substrate with electrod slurry."@en ;
@@ -378,6 +403,7 @@ coater:ElectrodeCoatingProcess rdf:type owl:Class ;
     skos:prefLabel "ElectrodeCoatingProcess"@en .
 
 coater:ElectrodeDryingProcess rdf:type owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Drying of a coated foil"@en ;
     # EMMO concept for HeatTreatment: https://w3id.org/emmo#EMMO_dacfc7dc_5ddb_4f67_986b_dcd01d649d60
     rdfs:subClassOf emmo:EMMO_2b4783a6_36ad_48c8_8f5d_fe7c05ad298b ;
     rdfs:comment "Process of drying a coated foil product."@en ;
@@ -425,6 +451,7 @@ coater:ElectrodeCoatingProcess rdfs:subClassOf [
 #  emmo:hasReferenceUnit  emmo:MilliMetre .
 
 coater:WidthQuantity a owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Width in millimetre"@en ;
   rdfs:label "WidthQuantity"@en ;
   skos:prefLabel "WidthQuantity"@en ;
   rdfs:comment "A length quantity describing a width, expressed as one decimal value in millimetre."@en ;
@@ -443,6 +470,7 @@ coater:WidthQuantity a owl:Class ;
     ] .
 
 coater:SpeedQuantity a owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Speed in metre per minute"@en ;
   rdfs:label "SpeedQuantity"@en ;
   skos:prefLabel "SpeedQuantity"@en ;
   rdfs:comment "A speed quantity, expressed as one decimal value in metre per minute."@en ;
@@ -461,6 +489,7 @@ coater:SpeedQuantity a owl:Class ;
     ] .
 
 coater:TemperatureQuantity a owl:Class ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Temperature in degree Celsius"@en ;
   rdfs:label "TemperatureQuantity"@en ;
   skos:prefLabel "TemperatureQuantity"@en ;
   rdfs:comment "A temperature quantity, expressed as one decimal value in degree Celsius."@en ;
@@ -482,40 +511,40 @@ coater:hasRollerWidth rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:hasQuantity ;
     rdfs:domain coater:CoaterDryerEquipment ;
     rdfs:range coater:WidthQuantity ;
-    rdfs:label "has Roller Width" ;
+    rdfs:label "hasRollerWidth" ;
     rdfs:comment "Width of the roller in mm." .
 
 coater:hasSubstrateWidth rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:hasQuantity ;
     rdfs:domain coater:CoaterDryerEquipment ;
     rdfs:range coater:WidthQuantity ;
-    rdfs:label "has Substrate Width" ;
+    rdfs:label "hasSubstrateWidth" ;
     rdfs:comment "Width of the substrate material in mm." .
 
 coater:hasCoatingWidth rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:hasQuantity ;
     rdfs:domain coater:CoatingDevice ;
     rdfs:range coater:WidthQuantity ;
-    rdfs:label "has Coating Width" ;
+    rdfs:label "hasCoatingWidth" ;
     rdfs:comment "Width of the coating in mm." .
 
 coater:hasCoatingSpeedMin rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:hasQuantity ;
     rdfs:domain coater:UnwindingDevice ;
     rdfs:range coater:SpeedQuantity ;
-    rdfs:label "has Minimum Material Speed" ;
+    rdfs:label "hasMinimumMaterialSpeed" ;
     rdfs:comment "Minimum speed of the material through the equipment in m/min." .
 
 coater:hasCoatingSpeedMax rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:hasQuantity ;
     rdfs:domain coater:UnwindingDevice ;
     rdfs:range coater:SpeedQuantity ;
-    rdfs:label "has Maximum Material Speed" ;
+    rdfs:label "hasMaximumMaterialSpeed" ;
     rdfs:comment "Maximum speed of the material through the equipment in m/min." .
 
 coater:hasTemperatureMax rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf emmo:hasQuantity ;
     rdfs:domain coater:HotAir_DryerDevice ;
     rdfs:range coater:TemperatureQuantity ;
-    rdfs:label "has Maximum Temperature" ;
+    rdfs:label "hasMaximumTemperature" ;
     rdfs:comment "Maximum temperature in the hot air dryer in Celsius." .
